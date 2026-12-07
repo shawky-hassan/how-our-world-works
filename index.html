@@ -35,7 +35,7 @@ const systems=[
     "input": "Published content, campaign links and consent choices",
     "output": "Website engagement and form submissions",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Depends on the market",
     "notes": "Detailed capture and platform connections still need to be confirmed.",
     "kind": "system"
   },
@@ -49,7 +49,7 @@ const systems=[
     "input": "Eligible contacts, campaign context and Demandbase-driven nurture instructions",
     "output": "Program membership, email engagement and lifecycle updates",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Concur",
     "notes": "Core integration is confirmed; the named platform owner and exact field-level data contract are still to be mapped.",
     "kind": "system"
   },
@@ -63,7 +63,7 @@ const systems=[
     "input": "Manual uploads of datasource files; no automated engagement or CRM feeds",
     "output": "Datasets and dashboards prepared from uploaded data",
     "status": "Manual uploads",
-    "ownerLabel": "Unassigned · MarTech proposed",
+    "ownerLabel": "Concur",
     "notes": "The Demandbase connection is planned. Genie is a capability inside Databricks; the ABX reporting setup is ongoing. No live ingestion or CRM sync is configured; Genie is an internal capability rather than a separate integration.",
     "kind": "system"
   },
@@ -77,7 +77,7 @@ const systems=[
     "input": "Manually prepared datasource files",
     "output": "Uploaded reporting datasets",
     "status": "Current method",
-    "ownerLabel": "Upload owner to confirm",
+    "ownerLabel": "No owner assigned",
     "notes": "Manual handling is the current state; automation is a future integration project.",
     "kind": "data process",
     "shortName": "Manual uploads"
@@ -92,7 +92,7 @@ const systems=[
     "input": "Permitted identifiers and account context",
     "output": "Resolved customer or account identity",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "No owner assigned",
     "notes": "This is a data capability, not a confirmed independent live integration. SAP CDP provides identity unification within its platform.",
     "kind": "capability"
   },
@@ -106,8 +106,8 @@ const systems=[
     "input": "Account and contact context, core integration updates and Demandbase-created SDR tasks",
     "output": "CRM account, opportunity and sales-activity context",
     "status": "Live",
-    "ownerLabel": "Owner to confirm · possibly Concur",
-    "notes": "Concur is a possible owner, not a confirmed assignment. Task creation is a Demandbase Orchestration workflow, not an additional integration platform.",
+    "ownerLabel": "Concur",
+    "notes": "Platform owner is Concur. Salesforce is on a planned retirement path in 2028; SAP Sales Cloud is the anticipated successor. Task creation is a Demandbase Orchestration workflow, not an additional integration platform.",
     "kind": "system"
   },
   {
@@ -120,7 +120,7 @@ const systems=[
     "input": "Potential account and customer data, subject to design review",
     "output": "Potential CRM context and workflows",
     "status": "Under review",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Concur",
     "notes": "SAP Sales Cloud is a CRM-side option under review, following a path analogous to Salesforce. No live integration is asserted.",
     "kind": "system"
   },
@@ -134,7 +134,7 @@ const systems=[
     "input": "Account context and eligible contacts",
     "output": "Touches, replies and meetings",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "No owner assigned",
     "notes": "A business workflow using Salesforce context. No additional API integration is asserted. Outreach is the named platform whose Demandbase connection is ongoing.",
     "kind": "workflow"
   },
@@ -175,8 +175,8 @@ const systems=[
     "purpose": "A natural-language analytics capability inside Databricks. ABX KPI reporting setup is ongoing.",
     "input": "The same underlying ABX datasource used for reporting, brought into Databricks manually",
     "output": "Business answers and visualizations once the reporting setup is ready",
-    "status": "In progress",
-    "ownerLabel": "Unassigned with Databricks · MarTech proposed",
+    "status": "Live",
+    "ownerLabel": "Concur",
     "notes": "Genie is inside Databricks. There is no Genie-to-Demandbase-Copilot connection and no separate source-data integration implied.",
     "kind": "built-in capability"
   },
@@ -190,7 +190,7 @@ const systems=[
     "input": "ABX datasource used by existing dashboards",
     "output": "Performance views, filters and charts",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Marketing Analytics and Insights",
     "notes": "Databricks reporting uses the same underlying source through manual uploads. A live Databricks-to-Tableau API integration is not confirmed.",
     "kind": "system"
   },
@@ -205,7 +205,7 @@ const systems=[
     "output": "Grounded answers with source citations",
     "status": "Active",
     "ownerLabel": "MarTech / Shawky Hassan",
-    "notes": "Built on SAP BTP OneAI. Model: GPT-4.1 mini; temperature: 0.2. This is a documentation assistant, not a live Demandbase account-data integration. Public BTP space; no credentials required according to the supplied reference. Channels: Slack, Teams and SharePoint. Escalation: Wrike intake form.",
+    "notes": "Built on SAP BTP OneAI. Model: GPT-4.1 mini; temperature: 0.2. This is a documentation assistant, not a live Demandbase account-data integration. Public BTP space; no credentials required. Channels: Slack, Teams and SharePoint. Escalation: <a href='https://www.wrike.com/frontend/requestforms/index.html?token=eyJhY2NvdW50SWQiOjUyMzA1MzYsInRhc2tGb3JtSWQiOjg2MjU5Mn0JNDg0MzU3MzQ1NzYxNgk5OGM0MTBiZTgyYmQxYWZjNjM1NmRmMmM5YzBmOTNjODdjNjRiZmY4NzczZThkZTg2OTY2YjE3ZmM0NDM4ODRh' target='_blank'>Wrike intake form</a>.",
     "kind": "system",
     "shortName": "Demandbase Copilot",
     "useCases": [
@@ -215,7 +215,7 @@ const systems=[
       "Journeys and predictive models",
       "Campaign how-to"
     ],
-    "access": "Public BTP space; no credentials required according to the supplied reference. Find the shared entry point in Slack, Teams or SharePoint. Escalate unanswered questions through the Wrike intake form.",
+    "access": "Public BTP space; no credentials required. Find the shared entry point in Slack, Teams or SharePoint. Escalate unanswered questions through the <a href='https://www.wrike.com/frontend/requestforms/index.html?token=eyJhY2NvdW50SWQiOjUyMzA1MzYsInRhc2tGb3JtSWQiOjg2MjU5Mn0JNDg0MzU3MzQ1NzYxNgk5OGM0MTBiZTgyYmQxYWZjNjM1NmRmMmM5YzBmOTNjODdjNjRiZmY4NzczZThkZTg2OTY2YjE3ZmM0NDM4ODRh' target='_blank'>Wrike intake form</a>.",
     "relatedWork": [
       "ABX Global Program Tracker",
       "SharePoint Enablement Library",
@@ -232,7 +232,7 @@ const systems=[
     "input": "Account context and approved source attributes",
     "output": "Firmographics and field provenance",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Data Strategy team",
     "notes": "A data capability. Exact vendor, ownership and implementation paths remain to be confirmed.",
     "kind": "capability"
   },
@@ -246,7 +246,7 @@ const systems=[
     "input": "Concur customer data; SAP account, intent and buying-committee intelligence are planned for the migration",
     "output": "Unified profiles and CDP-built audiences; Marketo is the first planned activation layer",
     "status": "Sandbox / foundation",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Concur",
     "notes": "A Concur-specific sandbox has been provisioned. Marketo activation is planned; 2026 is foundation-building, with production delivery still ahead.",
     "kind": "system"
   },
@@ -260,7 +260,7 @@ const systems=[
     "input": "Account journey stage, buying-group context and SDR task",
     "output": "Owned follow-up and opportunity activity",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "No owner assigned",
     "notes": "Business workflow relationship. Responsibility mapping will be filled in a later version.",
     "kind": "workflow"
   },
@@ -288,7 +288,7 @@ const systems=[
     "input": "Existing ABX datasource and manually prepared reporting datasets",
     "output": "ABX KPI summaries and performance discussions",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Marketing Analytics and Insights",
     "notes": "Reporting is a capability; precise ownership and datasource definitions are still to be mapped.",
     "kind": "capability"
   },
@@ -302,7 +302,7 @@ const systems=[
     "input": "Approved audiences and creative",
     "output": "Campaign engagement and measurement",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Depends on the market",
     "notes": "Meta integration with Demandbase is in progress. Other activation connections are not claimed as completed.",
     "kind": "system"
   },
@@ -316,7 +316,7 @@ const systems=[
     "input": "Registrations, content and consent",
     "output": "Attendance and follow-up context",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Depends on the market",
     "notes": "Event-to-platform data paths and owners still need confirmation.",
     "kind": "system"
   },
@@ -330,7 +330,7 @@ const systems=[
     "input": "Approved content and campaign links",
     "output": "Engagement and referred visits",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Sarchana Bakshi & Seth Westhoff",
     "notes": "Meta activation is an integration project in progress. General social activity does not imply an automated platform connection.",
     "kind": "system"
   },
@@ -343,8 +343,8 @@ const systems=[
     "purpose": "Sales-engagement platform being connected to Demandbase for more coordinated account follow-up.",
     "input": "Planned qualified Demandbase audience and signal context",
     "output": "Planned outreach activation and response context",
-    "status": "In progress",
-    "ownerLabel": "Owner to confirm",
+    "status": "Planned",
+    "ownerLabel": "Sarchana Bakshi & Seth Westhoff",
     "notes": "The Demandbase integration is not complete. Account-based versus person-based triggers and security approvals are part of the design.",
     "kind": "system"
   },
@@ -357,8 +357,8 @@ const systems=[
     "purpose": "Paid-social activation destination being connected to Demandbase.",
     "input": "Planned qualified audiences, exclusions and approved creative",
     "output": "Planned campaign activation and measurement",
-    "status": "In progress",
-    "ownerLabel": "Owner to confirm",
+    "status": "Planned",
+    "ownerLabel": "Sarchana Bakshi & Seth Westhoff",
     "notes": "The Demandbase integration is not complete. Audience granularity, consent and security approvals must be resolved before production activation.",
     "kind": "system"
   },
@@ -372,7 +372,7 @@ const systems=[
     "input": "Potential approved audiences and creative",
     "output": "Potential campaign engagement",
     "status": "Planned",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Sarchana Bakshi & Seth Westhoff",
     "notes": "Additional proposed channel; no completed integration is asserted.",
     "kind": "system"
   },
@@ -386,7 +386,7 @@ const systems=[
     "input": "Team discussions and shared links",
     "output": "Conversations and coordination",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Concur",
     "notes": "Normal communications tool like Teams. There is no automated Demandbase-to-Slack connection.",
     "kind": "system"
   },
@@ -400,7 +400,7 @@ const systems=[
     "input": "Meetings, team discussions and shared links",
     "output": "Decisions, discussions and follow-ups",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
+    "ownerLabel": "Concur",
     "notes": "Normal communications tool. Channel availability is not an API integration.",
     "kind": "system"
   },
@@ -414,8 +414,8 @@ const systems=[
     "input": "Intake briefs, priorities and support requests",
     "output": "Assigned work, status and escalation records",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
-    "notes": "Wrike is the intake and escalation route; no automated orchestration integration is asserted.",
+    "ownerLabel": "Concur",
+    "notes": "Wrike is the intake and escalation route; no automated orchestration integration is asserted. Request form: https://www.wrike.com/frontend/requestforms/index.html?token=eyJhY2NvdW50SWQiOjUyMzA1MzYsInRhc2tGb3JtSWQiOjg2MjU5Mn0JNDg0MzU3MzQ1NzYxNgk5OGM0MTBiZTgyYmQxYWZjNjM1NmRmMmM5YzBmOTNjODdjNjRiZmY4NzczZThkZTg2OTY2YjE3ZmM0NDM4ODRh",
     "kind": "system"
   },
   {
@@ -428,8 +428,8 @@ const systems=[
     "input": "Reviewed enablement material; 275 documents in the supplied Copilot reference",
     "output": "Knowledge content and source references",
     "status": "Live",
-    "ownerLabel": "Owner to confirm",
-    "notes": "SharePoint is a knowledge source for the Copilot. Exact site links are not supplied.",
+    "ownerLabel": "Concur",
+    "notes": "SharePoint is a knowledge source for the Copilot. Site: https://sap.sharepoint.com/sites/127090",
     "kind": "system"
   },
   {
@@ -460,20 +460,6 @@ const systems=[
     "notes": "Knowledge reference only; not a live Demandbase data API.",
     "kind": "knowledge source",
     "shortName": "Demandbase Docs"
-  },
-  {
-    "id": "sap-marketing-cloud",
-    "name": "SAP Marketing Cloud",
-    "stream": "activation",
-    "layer": 0,
-    "owner": null,
-    "ownerLabel": "Owner to confirm",
-    "purpose": "Current segmentation platform referenced in the Concur SAP CDP migration; it is being retired.",
-    "input": "Concur marketing data and manually prepared segments",
-    "output": "Current segmentation and campaign context",
-    "status": "Retiring",
-    "kind": "system",
-    "notes": "The Concur-specific SAP CDP sandbox is the migration foundation. Marketo is the first planned activation layer."
   }
 ];
 const connections=[
@@ -493,9 +479,9 @@ const connections=[
   },
   {
     "to": "marketo",
-    "status": "To confirm",
-    "kind": "workflow relationship",
-    "label": "Both belong to the core integration domain; direct sync topology and field mapping need confirmation",
+    "status": "Live",
+    "kind": "core integration",
+    "label": "Direct integration confirmed; both platforms share the core Demandbase ecosystem",
     "from": "salesforce"
   },
   {
@@ -542,9 +528,9 @@ const connections=[
   },
   {
     "to": "genie",
-    "status": "In progress",
+    "status": "Live",
     "kind": "internal capability",
-    "label": "Genie is inside Databricks; ABX reporting setup is ongoing",
+    "label": "Genie is a built-in capability inside Databricks",
     "from": "databricks"
   },
   {
@@ -570,16 +556,16 @@ const connections=[
   },
   {
     "to": "outreach",
-    "status": "In progress",
-    "kind": "integration in progress",
-    "label": "Demandbase-to-Outreach activation is being implemented",
+    "status": "Planned",
+    "kind": "planned integration",
+    "label": "Demandbase-to-Outreach activation is planned",
     "from": "demandbase"
   },
   {
     "to": "meta",
-    "status": "In progress",
-    "kind": "integration in progress",
-    "label": "Demandbase-to-Meta audience activation is being implemented",
+    "status": "Planned",
+    "kind": "planned integration",
+    "label": "Demandbase-to-Meta audience activation is planned",
     "from": "demandbase"
   },
   {
@@ -657,7 +643,7 @@ const projects=[
     "workflow": "Account engagement views → buying-committee and account-progression context → shared marketing and SDR actions → KPI review using the available data sources.",
     "impact": "Intended improvements: better account progression, stronger SDR adoption, more complete buying groups, higher pipeline quality and less wasted outreach. No measured uplift has been supplied.",
     "lesson": "Define account progression, SDR adoption, buying-group completeness and pipeline quality consistently, then connect the measures to the actions marketing and sales can take.",
-    "status": "Status to confirm",
+    "status": "Ongoing",
     "stakeholders": [
       "Marketing Technology",
       "Data & Analytics",
@@ -708,7 +694,7 @@ const projects=[
     "workflow": "Product interest and intent context → relevant personas and buying roles → more relevant audiences → clearer stakeholder-engagement context for sales.",
     "impact": "A more precise, scalable foundation for ABX targeting, buying-committee engagement, sales enablement and performance measurement. The supplied group and persona counts describe the framework; no measured performance uplift has been supplied.",
     "lesson": "Buying groups work best when persona design, intent signals, data quality and sales adoption are managed as one connected system.",
-    "status": "Status to confirm",
+    "status": "Done",
     "stakeholders": [
       "Marketing Technology",
       "Sales Teams",
@@ -733,7 +719,7 @@ const projects=[
     "workflow": "Broad lists and inconsistent measurement rules → reviewed targeting, intent and tracking standards → monthly live-campaign review → more interpretable account signals.",
     "impact": "A cleaner, more reliable ABX foundation for account prioritization, engagement signals, sales context and campaign reporting. No measured improvement figures have been supplied.",
     "lesson": "ABX performance depends on clean inputs and clear governance alongside targeting and automation. Keep list, keyword, tracking and engagement-point decisions visible and reviewable.",
-    "status": "Status to confirm",
+    "status": "Ongoing",
     "stakeholders": [
       "Marketing Technology",
       "Field marketers",
@@ -813,7 +799,6 @@ const projects=[
     "problem": "Concur Marketing operates in a data silo without access to SAP customer intelligence, making segmentation manual and inefficient as SAP Marketing Cloud is retired.",
     "built": "A Concur-specific SAP CDP sandbox has been provisioned as the foundation for integrating Concur Marketing into SAP Customer Data Platform. Marketo is the first planned activation layer; production audience activation is not delivered yet.",
     "systems": [
-      "sap-marketing-cloud",
       "cdp",
       "marketo",
       "salesforce"
@@ -835,7 +820,7 @@ const projects=[
 const teamRows=[['Demandbase and 6sense platform ownership, Demandbase Enablement, campaign platforms and core integrations','Platform configuration, integration design and enablement standards','Demandbase enablement, campaign setup, access and integrations','Weekly operations review',['demandbase','6sense','marketo','copilot','wrike']],['Account selection, audience strategy and coordinated plays','ICP criteria and activation priorities','ABX audiences, intent rules and plays','Weekly ABX stand-up',['demandbase','6sense','orchestration']],['Account follow-up, contact relationships and deal activity','Outreach approach, accepted leads and next actions','Account alerts and outreach support','Weekly pipeline review',['salesforce','sales-engagement']],['CRM rules, territory ownership and revenue lifecycle','Routing, CRM ownership and qualification rules','Routing, duplicate accounts and lifecycle changes','Weekly revenue operations review',['salesforce','sales-engagement']],['Metric definitions and analytical support; Databricks ownership is not assigned','Proposed data models and reporting standards, subject to owner confirmation','Dashboards, KPI explanations and quality investigations','Cadence to confirm',['tableau','reporting']],['Identity, access policy and security review','Access approvals and integration risk controls','Permissions, vendor review and security incidents','Biweekly controls review',['teams-tool','slack','sharepoint']],['Messaging, assets and creative standards','Content suitability and creative approvals','Persona content and campaign creative','Weekly content planning',['sharepoint','wrike','social']],['Regional programs, local relevance and events','Regional priorities, event execution and localization','Local campaigns and event follow-up','Weekly regional coordination',['website','events','marketo']],['Strategic priorities and investment decisions','Budget, program priorities and outcomes','QBRs, performance interpretation and escalations','Monthly review / quarterly QBR',['tableau','reporting']]];
 const teams=teamRows.map((r,i)=>({id:i,name:owners[i],owns:r[0],decisions:r[1],requests:r[2],cadence:r[3],systems:r[4],contact:owners[i]+' lead (placeholder)',escalation:i===5?'Service desk → security lead → incident response':'Functional lead → relevant system / data owner → executive sponsor'}));
 const taskRows=[
-['I need access to a tool',5,'Manager → system owner → IT review','Tool name, role, purpose and permission level','IT service desk / access form','2–3 business days','Missing approval or unclear access level','IT verifies approval, provisions access and confirms completion.',['salesforce','demandbase']],
+['I need access to a tool',5,'Manager → system owner → IT review','Tool name, role, purpose and permission level','<a href="https://sap.sharepoint.com/teams/BusinessEngagementTeam/SitePages/Business-Enablement-Request-Form.aspx" target="_blank">SAP Business Enablement Request Form</a>','2–3 business days','Missing approval or unclear access level','IT verifies approval, provisions access and confirms completion.',['salesforce','demandbase']],
 ['I need to launch a campaign',0,'Sponsor → regional / ABX approval → readiness review','Audience, goal, assets, consent rules, launch date and tracking','Wrike / campaign intake','5–10 business days','Unapproved assets or incomplete consent and tracking','MarTech checks readiness and schedules activation.',['marketo','wrike']],
 ['I need to create an ABX audience',1,'ABX lead → account owner consultation → activation approval','ICP, account list, exclusions, persona, region and success measure','Wrike / ABX audience intake','3–5 business days','Unclear ICP, exclusions or permissions','ABX validates eligibility, reviews coverage and prepares the audience.',['demandbase','6sense']],
 ['I need to understand why a lead did not route',3,'RevOps triage → routing owner → MarTech if source-related','Lead ID, capture time, campaign, expected owner and observed behavior','Wrike / routing issue intake','Triage within 1 business day','Missing record ID, duplicates or territory exceptions','RevOps traces the lead, checks rules and records a fix or explanation.',['salesforce','marketo']],
@@ -846,7 +831,7 @@ const taskRows=[
 ['I need to escalate a data issue',4,'Data owner → MarTech / RevOps triage → IT if security-related','Affected records, impact, first observed time and reproducible example','Data issue intake; urgent impact through service desk','Urgent triage within 4 business hours','Unknown impact or missing examples','The owner assesses severity, contains the issue and shares status.',['databricks','salesforce']],
 ['I need to prepare for a QBR',8,'Sponsor → analytics validation → leadership review','Review period, decisions, program scope and KPI definitions','Wrike / QBR preparation','Start 10 business days before the QBR','Late requests or incomplete period data','The team validates the review pack and documents actions.',['tableau','reporting']]];
 const tasks=taskRows.map((r,i)=>({id:i,title:r[0],owner:r[1],approval:r[2],prepare:r[3],submit:r[4],timeline:r[5],blockers:r[6],next:r[7],systems:r[8]}));
-const flowRows=[["Website, email & events", "An account engages", "An account visits content, engages with email or attends an event. This learning story groups engagement signals; exact capture paths should be checked with the platform owner.", ["website", "marketo", "events"], "Permitted engagement, timestamp and campaign context", "Marketing teams and MarTech", "Missing consent, campaign tags or event context."], ["Marketo engagement", "The interaction has context", "Marketo campaign and contact context helps connect engagement to the account program. Capture eligibility and tracking consistently.", ["marketo"], "Contact eligibility, campaign membership and engagement", "Marketing teams and MarTech", "Inconsistent campaign tracking or duplicate records."], ["Demandbase account match", "Recognize the buying context", "Demandbase connects account fit, first-party engagement and third-party intent to product interest and buying roles. Identity and enrichment are capabilities, not Databricks ingestion feeds.", ["demandbase", "identity", "enrichment"], "Account fit, relevant intent and buying-group context", "MarTech and ABX program users", "Ambiguous matches, broad intent sets or stale account lists."], ["Salesforce & Marketo", "The core platforms align", "Demandbase works with Salesforce and Marketo in the core integration domain. Specific direct Salesforce–Marketo topology and field rules remain to confirm.", ["salesforce", "marketo", "demandbase"], "Account, contact, campaign and opportunity context", "Marketing and sales teams", "Conflicting definitions or incomplete field mapping."], ["Demandbase qualification", "The account reaches MQA", "Fit and engagement move an account through Aware → Qualified → Engaged → MQA. MQA means Marketing Qualified Account; the program criteria decide when sales should act.", ["demandbase"], "Account journey stage, score and buying-group context", "ABX program users and MarTech", "Scores treated as certainty or incomplete buying roles."], ["Demandbase Orchestration", "Create the next action", "Orchestration is a feature inside Demandbase. At MQA it can create a Salesforce task for an SDR, while marketing continues a nurture in Marketo.", ["orchestration", "salesforce", "marketo"], "Salesforce SDR task and Marketo nurture action", "SDRs, AEs and marketing teams", "Missing task context, exclusions or unclear follow-up ownership."], ["Salesforce opportunity", "Record account progress", "Sales follows up using the account and buying-group context, then records activity, next actions and opportunity progress in Salesforce.", ["salesforce", "sdr"], "Sales activity, opportunity stage and follow-up context", "Sales teams and program stakeholders", "Unrecorded activity or inconsistent opportunity updates."], ["Manual uploads & reporting", "Review the outcome", "Existing ABX dashboards and Databricks reporting use available source data. Databricks receives manual uploads today; Genie setup is ongoing and Demandbase ingestion is planned.", ["manual-uploads", "databricks", "tableau", "genie"], "Account progression, SDR adoption, buying-group completeness and pipeline quality", "Marketing, sales, analytics and leadership", "Data freshness, KPI definitions or a planned feed mistaken for a live integration."]];
+const flowRows=[["Website, email & events", "An account engages", "An account visits content, engages with email or attends an event. This learning story groups engagement signals; exact capture paths should be checked with the platform owner.", ["website", "marketo", "events"], "Permitted engagement, timestamp and campaign context", "Marketing teams and MarTech", "Missing consent, campaign tags or event context."], ["Marketo engagement", "The interaction has context", "Marketo campaign and contact context helps connect engagement to the account program. Capture eligibility and tracking consistently.", ["marketo"], "Contact eligibility, campaign membership and engagement", "Marketing teams and MarTech", "Inconsistent campaign tracking or duplicate records."], ["Demandbase account match", "Recognize the buying context", "Demandbase connects account fit, first-party engagement and third-party intent to product interest and buying roles. Identity and enrichment are capabilities, not Databricks ingestion feeds.", ["demandbase", "identity", "enrichment"], "Account fit, relevant intent and buying-group context", "MarTech and ABX program users", "Ambiguous matches, broad intent sets or stale account lists."], ["Salesforce & Marketo", "The core platforms align", "Demandbase works with Salesforce and Marketo in the core integration domain. Salesforce and Marketo have a confirmed direct integration.", ["salesforce", "marketo", "demandbase"], "Account, contact, campaign and opportunity context", "Marketing and sales teams", "Conflicting definitions or incomplete field mapping."], ["Demandbase qualification", "The account reaches MQA", "Fit and engagement move an account through Aware → Qualified → Engaged → MQA. MQA means Marketing Qualified Account; the program criteria decide when sales should act.", ["demandbase"], "Account journey stage, score and buying-group context", "ABX program users and MarTech", "Scores treated as certainty or incomplete buying roles."], ["Demandbase Orchestration", "Create the next action", "Orchestration is a feature inside Demandbase. At MQA it can create a Salesforce task for an SDR, while marketing continues a nurture in Marketo.", ["orchestration", "salesforce", "marketo"], "Salesforce SDR task and Marketo nurture action", "SDRs, AEs and marketing teams", "Missing task context, exclusions or unclear follow-up ownership."], ["Salesforce opportunity", "Record account progress", "Sales follows up using the account and buying-group context, then records activity, next actions and opportunity progress in Salesforce.", ["salesforce", "sdr"], "Sales activity, opportunity stage and follow-up context", "Sales teams and program stakeholders", "Unrecorded activity or inconsistent opportunity updates."], ["Manual uploads & reporting", "Review the outcome", "Existing ABX dashboards and Databricks reporting use available source data. Databricks receives manual uploads today; Genie setup is ongoing and Demandbase ingestion is planned.", ["manual-uploads", "databricks", "tableau", "genie"], "Account progression, SDR adoption, buying-group completeness and pipeline quality", "Marketing, sales, analytics and leadership", "Data freshness, KPI definitions or a planned feed mistaken for a live integration."]];
 const stages=flowRows.map((r,i)=>({id:i,title:r[0],simple:r[1],what:r[2],systems:r[3],data:r[4],users:r[5],risk:r[6]}));
 glossary.push(['MQA','Marketing Qualified Account: an account that meets the program criteria for sales follow-up. At MQA, Demandbase Orchestration can create a Salesforce SDR task.'],['Buying group','A product-specific set of buying roles and personas at an account, informed by relevant intent and engagement.'],['Engagement Points','Demandbase measurement rules that assign weight to engagement. Their definitions, exclusions and review cadence affect signal quality.'],['SAP CDP','SAP Customer Data Platform unifies first-party profiles and supports segmentation and activation. Concur has a sandbox foundation, with Marketo activation planned.']);
 const orchestrationTerm=glossary.find(g=>g[0]==='Orchestration');orchestrationTerm[1]='A Demandbase feature that can create Marketo nurtures or Salesforce SDR tasks using selected signals, audiences and rules.';
@@ -870,12 +855,12 @@ function visibleSystems(){let all=systems.filter(s=>state.detailed||simpleIds.in
 function sysIcon(s){return {engagement:'world',activation:'campaign',data:'data',crm:s.id==='salesforce'?'cloud':'sales',abx:'abx',ai:'spark',insights:'chart',collaboration:s.id==='wrike'?'project':s.id==='sharepoint'?'book':'message'}[s.stream]}
 function graphMarkup(){const visible=visibleSystems(),rows={},pos={};visible.forEach(s=>{rows[s.layer]=(rows[s.layer]||0)+1});const maxRows=Math.max(...Object.entries(rows).filter(([k])=>k!=='5').map(([,v])=>v)),height=Math.max(state.detailed?600:490,85+maxRows*91+(rows[5]?160:60)),counts={};visible.forEach(s=>{let n=counts[s.layer]||0;counts[s.layer]=n+1;pos[s.id]=s.layer===5?{x:25+n*275,y:height-88}:{x:25+s.layer*220,y:85+n*91}});const edges=connections.filter(l=>pos[l.from]&&pos[l.to]&&(state.showRoadmap||!isFuture(l)));return `<div class="map-scroll"><div class="graph" id="ecosystem" style="height:${height}px"><svg class="wires" viewBox="0 0 1120 ${height}" preserveAspectRatio="none" aria-hidden="true">${edges.map((l,i)=>{let a=pos[l.from],b=pos[l.to],forward=b.x>a.x,x1=a.x+(forward?174:0),x2=b.x+(forward?0:174),y1=a.y+33,y2=b.y+33,bend=Math.max(55,Math.abs(x2-x1)*.45),d=a.x===b.x?`M${a.x+174} ${y1} C${a.x+210} ${y1},${a.x+210} ${y2},${a.x+174} ${y2}`:(()=>{let mx=(x1+x2)/2+(i%7-3)*8,r=9,sy=y2>y1?1:-1;if(Math.abs(y2-y1)<6)return `M${x1} ${y1} H${x2}`;return `M${x1} ${y1} H${mx-r} Q${mx} ${y1} ${mx} ${y1+sy*r} V${y2-sy*r} Q${mx} ${y2} ${mx+r} ${y2} H${x2}`})(),type=l.kind==='core integration'?'core':isFuture(l)?'future':l.kind==='manual upload'?'manual':'relation';return `<path class="wire wire-${type}" data-from="${l.from}" data-to="${l.to}" data-kind="${l.kind}" data-status="${l.status}" d="${d}"/>${type==='core'?`<circle class="pulse" r="2.5"><animateMotion dur="${5+i*.2}s" repeatCount="indefinite" begin="-${i*.5}s" path="${d}"/></circle>`:''}`}).join('')}</svg>${['Engagement','Data foundation','CRM & sales','Demandbase & ABX','Insights & enablement'].map((l,i)=>`<div class="layer" style="left:${(25+i*220)/11.2}%">${l}</div>`).join('')}${rows[5]?`<div class="collaboration-label" style="top:${height-119}px">Communication & support · no automated Demandbase connection</div>`:''}${visible.map(s=>`<button class="node ${s.id==='demandbase'||s.id==='salesforce'||s.id==='marketo'?'core-node':''}" data-node="${s.id}" onclick="openSystem('${s.id}')" style="left:${pos[s.id].x/11.2}%;top:${pos[s.id].y}px;--c:${colors[s.stream]}" aria-label="${s.name}, ${s.status}. View details"><span class="node-icon">${icon(sysIcon(s))}</span><span><strong>${s.shortName||s.name}</strong><small>${s.status}${s.kind==='Demandbase feature'?' · feature':s.id==='genie'?' · built-in':''}</small></span></button>`).join('')}</div></div>`}
 function isFuture(l){return ['Planned','In progress','Under review','To confirm'].includes(l.status)&&!['internal capability'].includes(l.kind)}
-function renderMap(){return head('Our world, connected.','Demandbase, Marketo and Salesforce form the core integration domain. Explore current capabilities and unfinished connections without confusing them with live API feeds.','<span class="pill neutral">Version 2 · current & planned</span>')+`<div class="toolbar"><div class="chips">${['Full ecosystem','Core integrations','ABX','CRM','Data','AI','Campaign activation'].map(f=>`<button class="chip ${state.mapFilter===f?'active':''}" aria-pressed="${state.mapFilter===f}" onclick="setMapFilter('${f}')">${f}</button>`).join('')}</div><div class="segmented"><button class="${!state.detailed?'active':''}" aria-pressed="${!state.detailed}" onclick="state.detailed=false;render()">Simplified view</button><button class="${state.detailed?'active':''}" aria-pressed="${state.detailed}" onclick="state.detailed=true;render()">Detailed view</button></div></div><div class="map-context"><div><strong>Core platforms</strong><span>Demandbase · Salesforce · Marketo</span></div><div><strong>Reporting today</strong><span>Manual uploads → Databricks; Genie setup ongoing</span></div><div><strong>Next connections</strong><span>Outreach & Meta in progress; Demandbase → Databricks planned</span></div></div><section class="map-panel"><div class="map-title"><h3>The ecosystem</h3><div class="legend">${[['Data','blue'],['AI & enablement','purple'],['Activation','green'],['Sales & ABX','orange'],['Insights','teal']].map(l=>`<span><i style="--c:var(--${l[1]})"></i>${l[0]}</span>`).join('')}</div></div><div class="connection-legend"><span><i class="line-sample core"></i>Live core integration</span><span><i class="line-sample future"></i>Planned / ongoing / review</span><span><i class="line-sample relation"></i>Feature, workflow or knowledge relationship</span><span><i class="line-sample manual"></i>Manual upload</span><label><input type="checkbox" ${state.showRoadmap?'checked':''} onchange="state.showRoadmap=this.checked;render()">Show roadmap connections</label></div>${graphMarkup()}<div class="map-note"><span>Hover or focus to trace relationships · Select a node for its owner and connection status</span><span>${visibleSystems().length} entries visible</span></div></section><div class="reality-note"><strong>Ownership and integration scope</strong><p>MarTech owns Demandbase, 6sense review and Demandbase enablement. Salesforce ownership remains to confirm, possibly Concur. Databricks is unassigned, with MarTech proposed. Slack and Teams are ordinary communication channels; Genie is not connected to the Demandbase Copilot.</p></div>`}
+function renderMap(){return head('Our world, connected.','Demandbase, Marketo and Salesforce form the core integration domain. Explore current capabilities and unfinished connections without confusing them with live API feeds.','<span class="pill neutral">Version 2 · current & planned</span>')+`<div class="toolbar"><div class="chips">${['Full ecosystem','Core integrations','ABX','CRM','Data','AI','Campaign activation'].map(f=>`<button class="chip ${state.mapFilter===f?'active':''}" aria-pressed="${state.mapFilter===f}" onclick="setMapFilter('${f}')">${f}</button>`).join('')}</div><div class="segmented"><button class="${!state.detailed?'active':''}" aria-pressed="${!state.detailed}" onclick="state.detailed=false;render()">Simplified view</button><button class="${state.detailed?'active':''}" aria-pressed="${state.detailed}" onclick="state.detailed=true;render()">Detailed view</button></div></div><div class="map-context"><div><strong>Core platforms</strong><span>Demandbase · Salesforce · Marketo</span></div><div><strong>Reporting today</strong><span>Manual uploads → Databricks; Genie setup ongoing</span></div><div><strong>Next connections</strong><span>Outreach & Meta planned; Demandbase → Databricks planned</span></div></div><section class="map-panel"><div class="map-title"><h3>The ecosystem</h3><div class="legend">${[['Data','blue'],['AI & enablement','purple'],['Activation','green'],['Sales & ABX','orange'],['Insights','teal']].map(l=>`<span><i style="--c:var(--${l[1]})"></i>${l[0]}</span>`).join('')}</div></div><div class="connection-legend"><span><i class="line-sample core"></i>Live core integration</span><span><i class="line-sample future"></i>Planned / ongoing / review</span><span><i class="line-sample relation"></i>Feature, workflow or knowledge relationship</span><span><i class="line-sample manual"></i>Manual upload</span><label><input type="checkbox" ${state.showRoadmap?'checked':''} onchange="state.showRoadmap=this.checked;render()">Show roadmap connections</label></div>${graphMarkup()}<div class="map-note"><span>Hover or focus to trace relationships · Select a node for its owner and connection status</span><span>${visibleSystems().length} entries visible</span></div></section><div class="reality-note"><strong>Ownership and integration scope</strong><p>MarTech owns Demandbase, the 6sense review and Demandbase enablement. Salesforce, Databricks, Marketo and Genie are owned by Concur. Salesforce is on a planned retirement path in 2028; SAP Sales Cloud is the anticipated successor. Tableau and Reporting are owned by Marketing Analytics and Insights. Social, Outreach, Meta and Reddit are owned by Sarchana Bakshi & Seth Westhoff. Slack, Teams, Wrike and SharePoint are owned by Concur. Enrichment is owned by the Data Strategy team. Slack and Teams are ordinary communication channels; Genie is a built-in capability inside Databricks, not connected to the Demandbase Copilot.</p></div>`}
 
 function setMapFilter(f){state.mapFilter=f;if(f!=='Full ecosystem')state.detailed=true;render()}function bindGraph(){const ns=document.querySelectorAll('[data-node]');function highlight(id){let adjacent=new Set([id]);links.filter(l=>l.includes(id)).flat().forEach(x=>adjacent.add(x));ns.forEach(n=>{n.classList.toggle('dim',!adjacent.has(n.dataset.node));n.classList.toggle('hot',n.dataset.node===id)});document.querySelectorAll('.wire').forEach(w=>{let hot=w.dataset.from===id||w.dataset.to===id;w.classList.toggle('hot',hot);w.classList.toggle('dim',!hot)})}function clear(){document.querySelectorAll('.dim,.hot').forEach(n=>n.classList.remove('dim','hot'))}ns.forEach(n=>{n.onmouseenter=()=>highlight(n.dataset.node);n.onmouseleave=clear;n.onfocus=()=>highlight(n.dataset.node);n.onblur=clear})}
 function showDrawer(title,html){$('drawer-title').textContent=title;$('drawer-body').innerHTML=html;if(!$('drawer').open)$('drawer').showModal();$('drawer-body').scrollTop=0;setMotion(reduced,false)}function closeDrawer(){$('drawer').close()}
 function connectionItems(list,id){return list.length?list.map(l=>`<div class="connection-item"><button class="chip" onclick="openSystem('${l.from===id?l.to:l.from}')">${sysName(l.from===id?l.to:l.from)}</button><span class="connection-status">${l.status} · ${l.kind}</span><p>${l.label}</p></div>`).join(''):'No confirmed connection in this category.'}
-function openSystem(id){const s=systems.find(s=>s.id===id);if(!s)return;const connected=connections.filter(l=>l.from===id||l.to===id),core=connected.filter(l=>l.kind==='core integration'),future=connected.filter(isFuture),other=connected.filter(l=>l.kind!=='core integration'&&!isFuture(l)),related=projects.filter(p=>p.systems.includes(id));let extras=[];if(id==='copilot')extras=[['AI platform','SAP BTP OneAI'],['Knowledge sources','SharePoint enablement library · 275 documents; Demandbase Support Docs'],['Model configuration','GPT-4.1 mini · temperature 0.2'],['Common use cases',s.useCases.join(' · ')],['Entry points','Slack · Teams · SharePoint. These are shared access channels, not automated Demandbase integrations.'],['Escalation','Wrike intake form'],['Related initiatives',s.relatedWork.join(' · ')]];if(id==='cdp')extras=[['Current foundation','Concur-specific sandbox provisioned; production activation is not delivered.'],['Capabilities','First-party identity unification; custom data schemas for near-real-time personalization; audience segmentation and activation.'],['First activation path','SAP CDP → Marketo is planned. Salesforce transition is a later roadmap item.']];const access=s.access||(id==='databricks'||id==='genie'?'Ownership and access route are unassigned. Use the intake to clarify workspace access and the ABX reporting setup.':'Prepare your role, business purpose and permission needs, then ask through the appropriate intake. Named ownership and final access routes are still being mapped.');showDrawer('System & relationship overview',`<span class="pill ${s.status==='Live'||s.status==='Active'?'status-live':'neutral'}">${s.status}</span><h2>${s.name}</h2><p>${s.purpose}</p>${pairs([['Primary owner',s.ownerLabel||'Owner to confirm'],['Entry type',s.kind||'System'],['Data it receives',s.input],['Data it sends',s.output],['Core API integrations',connectionItems(core,id)],['Planned / ongoing / review connections',connectionItems(future,id)],['Capabilities, workflows & knowledge relationships',connectionItems(other,id)],...extras,['Current-state notes',s.notes],['How to access or ask for help',access],['Related projects',related.length?related.map(p=>`<button class="chip" onclick="openProject(${p.id})">${p.title}</button>`).join(''):'No project linked in this version.']])}<button class="btn primary" onclick="closeDrawer();state.task=${id==='copilot'?10:0};go('help')">${id==='copilot'?'Open the Demandbase support guide':'Open the access request guide'} ${icon('arrow')}</button>`)}
+function openSystem(id){const s=systems.find(s=>s.id===id);if(!s)return;const connected=connections.filter(l=>l.from===id||l.to===id),core=connected.filter(l=>l.kind==='core integration'),future=connected.filter(isFuture),other=connected.filter(l=>l.kind!=='core integration'&&!isFuture(l)),related=projects.filter(p=>p.systems.includes(id));let extras=[];if(id==='copilot')extras=[['AI platform','SAP BTP OneAI'],['Knowledge sources','SharePoint enablement library · 275 documents; Demandbase Support Docs'],['Model configuration','GPT-4.1 mini · temperature 0.2'],['Common use cases',s.useCases.join(' · ')],['Entry points','Slack · Teams · SharePoint. These are shared access channels, not automated Demandbase integrations.'],['Escalation','Wrike intake form'],['Related initiatives',s.relatedWork.join(' · ')]];if(id==='cdp')extras=[['Current foundation','Concur-specific sandbox provisioned; production activation is not delivered.'],['Capabilities','First-party identity unification; custom data schemas for near-real-time personalization; audience segmentation and activation.'],['First activation path','SAP CDP → Marketo is planned. Salesforce transition is a later roadmap item.']];const access=s.access||(id==='databricks'||id==='genie'?'Owner is Concur. Use the SAP Business Enablement Request Form to request workspace access and clarify the ABX reporting setup.':'Prepare your role, business purpose and permission needs, then submit the <a href="https://sap.sharepoint.com/teams/BusinessEngagementTeam/SitePages/Business-Enablement-Request-Form.aspx" target="_blank">SAP Business Enablement Request Form</a>. Named ownership and final access routes for some systems are still being mapped.');showDrawer('System & relationship overview',`<span class="pill ${s.status==='Live'||s.status==='Active'?'status-live':'neutral'}">${s.status}</span><h2>${s.name}</h2><p>${s.purpose}</p>${pairs([['Primary owner',s.ownerLabel||'Owner to confirm'],['Entry type',s.kind||'System'],['Data it receives',s.input],['Data it sends',s.output],['Core API integrations',connectionItems(core,id)],['Planned / ongoing / review connections',connectionItems(future,id)],['Capabilities, workflows & knowledge relationships',connectionItems(other,id)],...extras,['Current-state notes',s.notes],['How to access or ask for help',access],['Related projects',related.length?related.map(p=>`<button class="chip" onclick="openProject(${p.id})">${p.title}</button>`).join(''):'No project linked in this version.']])}<button class="btn primary" onclick="closeDrawer();state.task=${id==='copilot'?10:0};go('help')">${id==='copilot'?'Open the Demandbase support guide':'Open the access request guide'} ${icon('arrow')}</button>`)}
 
 const flowCoords=[[3,62],[28,62],[53,62],[78,62],[78,235],[53,235],[28,235],[3,235]];
 function flowPath(i){const a=flowCoords[i],b=flowCoords[i+1],x1=(a[0]+10)*8,x2=(b[0]+10)*8,y1=a[1]+50,y2=b[1]+50;return x1===x2?`M${x1} ${y1} C${x1+70} ${y1+30},${x2+70} ${y2-30},${x2} ${y2}`:`M${x1} ${y1} C${(x1+x2)/2} ${y1},${(x1+x2)/2} ${y2},${x2} ${y2}`}
